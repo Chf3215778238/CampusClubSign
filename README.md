@@ -32,18 +32,20 @@ src/main/webapp/
 ├── jsp/       页面
 ├── static/    样式文件
 └── WEB-INF/   web.xml
+schema.sql     数据库初始化脚本（建库、建表、示例数据）
 ```
 
 ## 本地运行
 
 1. 准备环境：JDK 8、Maven 3.6+、MySQL 8。
-2. 创建数据库（表由 DAO 中的 SQL 使用，需自行建表）：
+2. 初始化数据库：导入根目录的 `schema.sql`（建库、5 张表、少量示例数据）：
 
-   ```sql
-   CREATE DATABASE campus_club DEFAULT CHARACTER SET utf8mb4;
+   ```bash
+   mysql -u root -p < schema.sql
    ```
 
-   涉及的数据表：`user`、`club`、`activity`、`sign_up`、`sign_in`。
+   也可以在 Navicat / IDEA 的数据库工具里直接运行该脚本。涉及的数据表：`user`、`club`、`activity`、`sign_up`、`sign_in`。
+
 3. 修改数据库连接：编辑 `src/main/java/com/club/util/DBUtil.java`，填写本机 MySQL 的账号密码。
 4. 启动：
 
@@ -52,6 +54,24 @@ src/main/webapp/
    ```
 
 5. 浏览器访问 <http://localhost:8080/>。
+
+## 默认账号（来自 schema.sql 示例数据）
+
+| 账号 | 密码 | 角色 | 能力 |
+| --- | --- | --- | --- |
+| `admin` | `123456` | 超级管理员（superAdmin） | 管理社团、分配社团管理员 |
+| `clubadmin` | `123456` | 社团管理员（clubAdmin） | 管理本社团活动、查看报名 / 签到名单 |
+| `student` | `123456` | 学生（student） | 浏览活动、报名、签到、查看个人中心 |
+
+## 数据库表
+
+| 表 | 说明 |
+| --- | --- |
+| `user` | 用户，`role` 区分 student / clubAdmin / superAdmin |
+| `club` | 社团，`admin_id` 指向负责的社团管理员 |
+| `activity` | 活动，`status` 为 normal / end / cancel |
+| `sign_up` | 报名记录，`(activity_id, user_id)` 唯一 |
+| `sign_in` | 签到记录，`(activity_id, user_id)` 唯一 |
 
 ## 说明
 
