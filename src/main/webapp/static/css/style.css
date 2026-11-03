@@ -1,0 +1,115 @@
+/* ===== 校园社团活动系统 统一样式 ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:#2a2340;background:#f6f2ff;line-height:1.65;min-height:100vh;
+}
+a{color:#7c5cff;text-decoration:none}
+a:hover{color:#5b3cf0}
+
+/* 顶部导航 */
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  padding:14px 28px;background:#fff;border-bottom:1px solid #efe9fb;position:sticky;top:0;z-index:10;
+  box-shadow:0 4px 18px rgba(90,60,200,.08);
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:#5b3cf0}
+.brand .logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#7c5cff,#ff6fa5);display:flex;align-items:center;justify-content:center;color:#fff;font-size:17px}
+.topbar .right{display:flex;align-items:center;gap:16px;font-size:14px}
+.topbar .role-tag{background:#f3efff;color:#5b3cf0;border-radius:99px;padding:4px 13px;font-size:13px}
+.topbar .out{color:#ff6fa5}
+
+/* 主容器 */
+.page{max-width:1000px;margin:26px auto;padding:0 20px}
+
+/* 标题区 */
+.page-title{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.page-title h2{font-size:23px;color:#2a2340}
+.page-title .crumb{color:#8a82a6;font-size:13px;margin-left:auto}
+
+/* 卡片 */
+.card{background:#fff;border:1px solid #efe9fb;border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(90,60,200,.06);margin-bottom:20px}
+.card h3{font-size:17px;color:#3a3260;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid #efe9fb;border-radius:16px;padding:6px;box-shadow:0 8px 24px rgba(90,60,200,.06)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th{background:#f7f4ff;color:#5b3cf0;font-weight:600;text-align:left;padding:12px 14px;font-size:13.5px;white-space:nowrap}
+td{padding:12px 14px;border-top:1px solid #f3effb;font-size:14px;color:#4a4465;vertical-align:middle}
+tr:hover td{background:#faf8ff}
+
+/* 状态标签 */
+.tag{display:inline-block;border-radius:99px;padding:3px 12px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.tag-normal{background:#e6f7f0;color:#0e9c76}
+.tag-end{background:#eef0f5;color:#6b7280}
+.tag-cancel{background:#ffe8ef;color:#d6336c}
+.tag-id{background:#f3efff;color:#5b3cf0}
+
+/* 操作链接 */
+.op{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600}
+.op-edit{color:#5b3cf0}
+.op-list{color:#0e9c76}
+.op-del{color:#d6336c}
+.op-end{color:#f59f00}
+
+/* 按钮 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;border-radius:12px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;transition:.2s}
+.btn-primary{background:linear-gradient(135deg,#7c5cff,#a06bff);color:#fff;box-shadow:0 6px 16px rgba(124,92,255,.28)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(124,92,255,.36)}
+.btn-ghost{background:#f3efff;color:#5b3cf0}
+.btn-ghost:hover{background:#e9e1ff}
+.btn-danger{background:#ffe8ef;color:#d6336c}
+.btn-danger:hover{background:#ffd7e3}
+.btn-green{background:#e6f7f0;color:#0e9c76}
+.btn-green:hover{background:#d0f1e6}
+.btn-block{width:100%}
+
+/* 表单 */
+.form-table{border-collapse:collapse}
+.form-table td{padding:9px 8px;border:none}
+.form-table label{font-size:14px;color:#5a5472;font-weight:500}
+input[type=text],input[type=password],input[type=number],input[type=datetime-local],select,textarea{
+  border:1.5px solid #e2dbf7;border-radius:11px;padding:9px 13px;font-size:14px;width:100%;background:#fdfcff;color:#2a2340;
+  transition:border-color .2s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#7c5cff;box-shadow:0 0 0 3px rgba(124,92,255,.12)}
+
+/* 登录页 */
+.login-body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;
+  background:linear-gradient(135deg,#5b3cf0 0%,#8a5cf5 45%,#c056e8 75%,#ff6fa5 100%)}
+.login-card{background:#fff;border-radius:24px;padding:40px 36px;width:100%;max-width:400px;box-shadow:0 24px 60px rgba(40,10,120,.35)}
+.login-card .logo-big{width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,#7c5cff,#ff6fa5);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:#fff;font-size:30px}
+.login-card h1{font-size:21px;text-align:center;color:#2a2340;margin-bottom:6px}
+.login-card .sub{text-align:center;color:#8a82a6;font-size:13px;margin-bottom:24px}
+.login-field{margin-bottom:14px}
+.login-field label{display:block;font-size:13px;color:#6b6588;margin-bottom:6px;font-weight:600}
+.msg{background:#ffe8ef;color:#d6336c;border-radius:11px;padding:10px 14px;font-size:13.5px;margin-bottom:14px;text-align:center}
+
+/* 首页菜单 */
+.home-menu{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}
+.menu-item{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #efe9fb;border-radius:16px;padding:20px 22px;box-shadow:0 6px 18px rgba(90,60,200,.06);transition:.2s}
+.menu-item:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(124,92,255,.16);border-color:#d9cdff}
+.menu-item .m-ic{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff;flex:none}
+.menu-item .m-tx b{display:block;font-size:16px;color:#2a2340}
+.menu-item .m-tx span{font-size:13px;color:#8a82a6}
+.menu-item .m-go{margin-left:auto;color:#c9c0e8;font-size:20px}
+
+/* 详情页 */
+.detail-box{display:grid;grid-template-columns:1fr;gap:0;background:#fff;border:1px solid #efe9fb;border-radius:16px;overflow:hidden}
+.detail-box .row{display:flex;border-bottom:1px solid #f3effb;padding:0}
+.detail-box .row:last-child{border:none}
+.detail-box .key{width:120px;flex:none;background:#f7f4ff;color:#5b3cf0;font-weight:600;font-size:13.5px;padding:12px 16px}
+.detail-box .val{padding:12px 16px;font-size:14px;color:#4a4465;flex:1}
+.status-panel{background:#fff8f0;border:1px solid #f6e3c3;border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.status-ok{background:#e6f7f0;border-color:#bfeadd}
+
+/* 空态 */
+.empty{text-align:center;color:#a99fd0;padding:36px 0;font-size:14px}
+
+footer{text-align:center;color:#a99fd0;font-size:12.5px;padding:30px 0 20px}
+
+@media (min-width:640px){
+  .home-menu{grid-template-columns:repeat(2,1fr)}
+  .detail-box .key{width:150px}
+}
