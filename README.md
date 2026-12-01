@@ -77,3 +77,18 @@ schema.sql     数据库初始化脚本（建库、建表、示例数据）
 
 - `DBUtil.java` 中的连接信息为本机开发用的 `root/root`，正式部署请改为自己的账号，或改用外部配置文件。
 - 未提交 `target/`、`.idea/`、`*.log` 等构建产物与本机配置，见 `.gitignore`。
+
+## 部署
+
+从零部署（构建 WAR、初始化数据库、启动 Tomcat 9、健康检查、8 类故障分支）见 **[DEPLOY.md](DEPLOY.md)**；
+也可用 `docker-compose.yml` 一键启动 Tomcat 9 + MySQL 8（需 Docker 环境）。
+
+```bash
+mvn clean package -DskipTests            # 构建 WAR
+curl http://127.0.0.1:8080/campus-club/health   # 部署后探活
+```
+
+## 配对部署验证
+
+本项目已由郑红（GitHub：kiyoyam）在Windows 11 + JDK 11 + Tomcat 9.0.124 + MySQL 8.0.28
+中独立部署成功，部署过程记录见见 `docs/PAIRING-DEPLOY.md` 的部署确认单。
