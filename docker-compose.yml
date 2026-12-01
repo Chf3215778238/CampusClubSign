@@ -1,0 +1,53 @@
+# 一键启动：MySQL 8 + Tomcat 9（Java EE 8 / javax.servlet）
+# 用法：docker compose up -d --build
+# 注意：本文件为实验七整理的部署工件，本机未安装 Docker，未做实际运行验证，
+#      请在具备 Docker 的环境执行后按 DEPLOY.md 第 7 节验证。
+services:
+  mysql:
+    image: mysql:8.0.28
+    container_name: campus-mysql
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_general_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-Campus@2026}
+      MYSQL_DATABASE: campus_club
+      TZ: Asia/Shanghai
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./sql/demo-data.sql:/docker-entrypoint-initdb.d/02-demo.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-p${MYSQL_ROOT_PASSWORD:-Campus@2026}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    # 官方 Tomcat 9 镜像（JDK 11），绝对不能换成 tomcat:10 或 tomcat:latest
+    image: tomcat:9.0-jdk11-temurin
+    container_name: campus-app
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      CAMPUS_DB_URL: jdbc:mysql://mysql:3306/campus_club?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8&allowPublicKeyRetrieval=true
+      CAMPUS_DB_USER: root
+      CAMPUS_DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-Campus@2026}
+      JAVA_OPTS: -Dfile.encoding=UTF-8 -Duser.timezone=Asia/Shanghai
+      TZ: Asia/Shanghai
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./target/campus-sign-1.0-SNAPSHOT.war:/usr/local/tomcat/webapps/campus-club.war:ro
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://127.0.0.1:8080/campus-club/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 40s
+
+volumes:
+  mysql-data:
