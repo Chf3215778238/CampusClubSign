@@ -90,5 +90,6 @@ curl http://127.0.0.1:8080/campus-club/health   # 部署后探活
 
 ## 配对部署验证
 
-本项目已由郑红（GitHub：kiyoyam）在Windows 11 + JDK 11 + Tomcat 9.0.124 + MySQL 8.0.28
-中独立部署成功，部署过程记录见见 `docs/PAIRING-DEPLOY.md` 的部署确认单。
+本项目已由**郑红（kiyoyam）**于 2026-12-01 在 Windows 11 家庭中文版 + JDK 1.8.0_504 + MySQL 8.0.36 + tomcat7-maven-plugin（内嵌 Tomcat 7.0.47）环境中独立部署成功：`http://localhost:8080/jsp/login.jsp` 返回 200，学生 / 社团管理员 / 超级管理员三角色均可登录并完成报名与签到。
+
+部署回执：`docs/partner/部署回执-CampusClubSign-郑红.pdf`（3 页，含步骤、结果、5 条改进建议）；逐项检查表与确认单见 `docs/PAIRING-DEPLOY.md`。
