@@ -1,0 +1,75 @@
+{
+  "lab1": [
+    "labs/lab1-hello-servlet/pom.xml",
+    "labs/lab1-hello-servlet/src/main/java/cn/edu/kmu/jee/lab1/HelloServlet.java"
+  ],
+  "lab2": [
+    "labs/lab2-jdbc-crud/sql/schema.sql",
+    "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/model/Score.java",
+    "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/util/DbUtil.java",
+    "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/dao/ScoreDao.java",
+    "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/service/ScoreService.java",
+    "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/web/ScoreListServlet.java",
+    "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/web/ScoreAddServlet.java",
+    "labs/lab2-jdbc-crud/src/main/webapp/WEB-INF/views/list.jsp",
+    "labs/lab2-jdbc-crud/src/main/webapp/WEB-INF/views/add.jsp",
+    "labs/lab2-jdbc-crud/src/main/webapp/WEB-INF/classes/db.properties",
+    "labs/lab2-jdbc-crud/pom.xml"
+  ],
+  "lab3": [
+    "labs/lab3-session-filter-jstl/sql/lab3.sql",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/util/JdbcHelper.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/dao/ScoreDao.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/dao/UserDao.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/service/AuthService.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/web/LoginServlet.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/web/LogoutServlet.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/filter/EncodingFilter.java",
+    "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/filter/AuthFilter.java",
+    "labs/lab3-session-filter-jstl/src/main/webapp/WEB-INF/views/login.jsp",
+    "labs/lab3-session-filter-jstl/src/main/webapp/WEB-INF/views/list.jsp",
+    "labs/lab3-session-filter-jstl/pom.xml"
+  ],
+  "lab4": [
+    "campus-club/schema.sql",
+    "campus-club/src/main/java/com/club/entity/User.java",
+    "campus-club/src/main/java/com/club/entity/Activity.java",
+    "campus-club/src/main/java/com/club/dao/UserDao.java",
+    "campus-club/src/main/java/com/club/dao/ActivityDao.java",
+    "campus-club/src/main/java/com/club/dao/SignUpDao.java",
+    "campus-club/docs/SignUpServlet_MVP_snapshot.java",
+    "campus-club/pom.xml"
+  ],
+  "lab5": [
+    "campus-club/src/main/java/com/club/service/SignUpService.java",
+    "campus-club/src/main/java/com/club/servlet/SignUpServlet.java",
+    "campus-club/src/main/java/com/club/servlet/SignInServlet.java",
+    "campus-club/src/main/java/com/club/dao/SignUpDao.java",
+    "campus-club/sql/demo-data.sql",
+    "campus-club/DEPLOY.md"
+  ],
+  "lab6": [
+    "campus-club/DEPLOY.md",
+    "campus-club/schema.sql",
+    "campus-club/deploy/verify.bat",
+    "campus-club/pom.xml"
+  ],
+  "lab7": [
+    "campus-club/docs/DBUtil_before_hardening.java",
+    "campus-club/src/main/java/com/club/util/DBUtil.java",
+    "campus-club/src/main/java/com/club/servlet/HealthServlet.java",
+    "campus-club/docker-compose.yml",
+    "campus-club/.env.example",
+    "campus-club/deploy/verify.bat"
+  ],
+  "lab8": [
+    "campus-club/README.md",
+    "campus-club/DEPLOY.md",
+    "campus-club/schema.sql",
+    "campus-club/sql/demo-data.sql",
+    "campus-club/docker-compose.yml",
+    "campus-club/src/main/java/com/club/service/SignUpService.java",
+    "campus-club/src/main/java/com/club/servlet/HealthServlet.java",
+    "campus-club/docs/PAIRING-DEPLOY.md"
+  ]
+}

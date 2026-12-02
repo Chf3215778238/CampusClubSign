@@ -1,0 +1,65 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#0f1720;font-family:'Cascadia Mono',Consolas,monospace;}
+.bar{height:38px;background:#1b2634;display:flex;align-items:center;padding:0 16px;color:#8fa6bd;font-size:13px;}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:7px;}
+pre{margin:0;padding:18px 20px;color:#d7e3f0;font-size:13.5px;line-height:22px;white-space:pre-wrap;word-break:break-all;}
+.t{color:#7ee787;}
+</style></head><body>
+<div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span>
+<span class="dot" style="background:#28c840"></span><span style="margin-left:12px">MySQL 8：t_score 表结构与数据、campus_club 表清单</span></div>
+<pre>mysql&gt; USE jee_lab;
+mysql&gt; SHOW CREATE TABLE t_score\G
+Traceback (most recent call last):
+  File &quot;D:\deepseek工作区\_env\mysql_run.py&quot;, line 51, in &lt;module&gt;
+    raise SystemExit(main())
+                     ^^^^^^
+  File &quot;D:\deepseek工作区\_env\mysql_run.py&quot;, line 40, in main
+    proc = subprocess.run(cmd, input=payload, capture_output=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+
+mysql&gt; USE jee_lab;
+mysql&gt; SELECT id,student_no,student_name,course_name,score FROM t_score ORDER BY id;
+Traceback (most recent call last):
+  File &quot;D:\deepseek工作区\_env\mysql_run.py&quot;, line 51, in &lt;module&gt;
+    raise SystemExit(main())
+                     ^^^^^^
+  File &quot;D:\deepseek工作区\_env\mysql_run.py&quot;, line 40, in main
+    proc = subprocess.run(cmd, input=payload, capture_output=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+
+mysql&gt; USE campus_club;
+mysql&gt; SHOW TABLES;
+Traceback (most recent call last):
+  File &quot;D:\deepseek工作区\_env\mysql_run.py&quot;, line 51, in &lt;module&gt;
+    raise SystemExit(main())
+                     ^^^^^^
+  File &quot;D:\deepseek工作区\_env\mysql_run.py&quot;, line 40, in main
+    proc = subprocess.run(cmd, input=payload, capture_output=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File &quot;C:\Users\ADMIN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py&quot;, line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] 系统找不到指定的文件。</pre></body></html>

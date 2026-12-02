@@ -1,0 +1,22 @@
+ Volume in drive D is DATA.
+ Volume Serial Number is 4CBC-AC39
+
+ Directory of D:\deepseek工作区\_env\tomcat\apache-tomcat-9.0.124\webapps
+
+2026/12/01  14:47    <DIR>          .
+2026/12/01  14:05    <DIR>          ..
+2026/12/01  14:35    <DIR>          campus-club
+2026/12/01  14:35         6,390,957 campus-club.war
+2026/12/01  14:05    <DIR>          docs
+2026/12/01  14:05    <DIR>          examples
+2026/12/01  14:05    <DIR>          host-manager
+2026/12/01  14:13    <DIR>          lab1
+2026/12/01  14:13             3,279 lab1.war
+2026/12/01  14:15    <DIR>          lab2
+2026/12/01  14:14         2,356,302 lab2.war
+2026/12/01  14:18    <DIR>          lab3
+2026/12/01  14:18         2,737,482 lab3.war
+2026/12/01  14:05    <DIR>          manager
+2026/12/01  14:05    <DIR>          ROOT
+               4 File(s)     11,488,020 bytes
+              11 Dir(s)  232,275,243,008 bytes free

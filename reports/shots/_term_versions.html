@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#0f1720;font-family:'Cascadia Mono',Consolas,monospace;}
+.bar{height:38px;background:#1b2634;display:flex;align-items:center;padding:0 16px;color:#8fa6bd;font-size:13px;}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:7px;}
+pre{margin:0;padding:18px 20px;color:#d7e3f0;font-size:13.5px;line-height:22px;white-space:pre-wrap;word-break:break-all;}
+.t{color:#7ee787;}
+</style></head><body>
+<div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span>
+<span class="dot" style="background:#28c840"></span><span style="margin-left:12px">环境版本核对 · java / javac / mvn / catalina / mysql</span></div>
+<pre>D:\deepseek工作区&gt; java -version
+openjdk version &quot;11.0.33.1&quot; 2026-11-17
+OpenJDK Runtime Environment Temurin-11.0.33.1+1 (build 11.0.33.1+1)
+OpenJDK 64-Bit Server VM Temurin-11.0.33.1+1 (build 11.0.33.1+1, mixed mode)
+
+D:\deepseek工作区&gt; javac -version
+javac 11.0.33.1
+
+D:\deepseek工作区&gt; mvn -v
+Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+Maven home: D:\deepseek������\_env\maven\apache-maven-3.9.16
+Java version: 11.0.33.1, vendor: Eclipse Adoptium, runtime: D:\deepseek������\_env\jdk\jdk-11.0.33.1+1
+Default locale: zh_CN, platform encoding: GBK
+OS name: &quot;windows 11&quot;, version: &quot;10.0&quot;, arch: &quot;amd64&quot;, family: &quot;windows&quot;
+
+D:\deepseek工作区&gt; catalina.bat version
+Using CATALINA_BASE:   &quot;D:\deepseek工作区\_env\tomcat\apache-tomcat-9.0.124&quot;
+Using CATALINA_HOME:   &quot;D:\deepseek工作区\_env\tomcat\apache-tomcat-9.0.124&quot;
+Using CATALINA_TMPDIR: &quot;D:\deepseek工作区\_env\tomcat\apache-tomcat-9.0.124\temp&quot;
+Using JRE_HOME:        &quot;D:\deepseek工作区\_env\jdk\jdk-11.0.33.1+1&quot;
+Using CLASSPATH:       &quot;D:\deepseek工作区\_env\tomcat\apache-tomcat-9.0.124\bin\bootstrap.jar;D:\deepseek工作区\_env\tomcat\apache-tomcat-9.0.124\bin\tomcat-juli.jar&quot;
+Using CATALINA_OPTS:   &quot;&quot;
+Server version: Apache Tomcat/9.0.124
+Server built:   Nov 9 2026 20:35:38 UTC
+Server number:  9.0.124.0
+OS Name:        Windows 11
+OS Version:     10.0
+Architecture:   amd64
+JVM Version:    11.0.33.1+1
+JVM Vendor:     Eclipse Adoptium
+APR loaded:     false
+
+Third-party libraries:
+  ecj-4.20.jar: 3.26.0.v20210609-0549
+NOTE: Picked up JDK_JAVA_OPTIONS:  --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+
+D:\deepseek工作区&gt; mysql -uroot -h127.0.0.1 -P3307 -e &quot;SELECT VERSION(), @@port&quot;
+ERROR [WinError 2] 系统找不到指定的文件。</pre></body></html>

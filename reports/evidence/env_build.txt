@@ -1,0 +1,14 @@
+D:\deepseek工作区> python _env\build.py D:\deepseek工作区\labs\lab1-hello-servlet
+WAR OK D:\deepseek工作区\labs\lab1-hello-servlet\target\lab1.war 3279 bytes
+
+D:\deepseek工作区> python _env\build.py D:\deepseek工作区\labs\lab2-jdbc-crud
+WAR OK D:\deepseek工作区\labs\lab2-jdbc-crud\target\lab2.war 2356302 bytes
+
+D:\deepseek工作区> python _env\build.py D:\deepseek工作区\labs\lab3-session-filter-jstl
+WAR OK D:\deepseek工作区\labs\lab3-session-filter-jstl\target\lab3.war 2737482 bytes
+
+D:\deepseek工作区> python _env\build.py D:\deepseek工作区\campus-club
+WAR OK D:\deepseek工作区\campus-club\target\campus-club.war 6390957 bytes
+
+D:\deepseek工作区> python _env\build.py D:\deepseek工作区\labs\campus-activity
+WAR OK D:\deepseek工作区\labs\campus-activity\target\campus-activity.war 2766751 bytes

@@ -1,0 +1,97 @@
+{
+  "total": 18,
+  "latest": "96a2986ef9b99286d08302b5d9c7b87c252e6b85",
+  "latest_short": "96a2986",
+  "rows": [
+    [
+      "b21941f",
+      "Initial commit",
+      "2026-11-03 15:16"
+    ],
+    [
+      "fa1d22c",
+      "Initial commit: campus club sign-in system",
+      "2026-11-03 15:16"
+    ],
+    [
+      "84aeeec",
+      "Add schema.sql and update README",
+      "2026-11-03 15:25"
+    ],
+    [
+      "c944449",
+      "feat: add SignUpService with sign-up window and capacity rules",
+      "2026-12-01 09:22"
+    ],
+    [
+      "a632545",
+      "refactor: delegate sign-up rules from servlet to service",
+      "2026-12-01 09:22"
+    ],
+    [
+      "712f386",
+      "feat: add /health endpoint for deployment verification",
+      "2026-12-01 09:22"
+    ],
+    [
+      "8ba848d",
+      "fix: externalize datasource config and allow empty password",
+      "2026-12-01 09:22"
+    ],
+    [
+      "ad33439",
+      "docs: add DEPLOY.md with troubleshooting branches",
+      "2026-12-01 09:22"
+    ],
+    [
+      "2aa9f44",
+      "chore: add docker-compose for tomcat9 and mysql8",
+      "2026-12-01 09:22"
+    ],
+    [
+      "9050be5",
+      "chore: add deployment environment template",
+      "2026-12-01 09:23"
+    ],
+    [
+      "ee1b251",
+      "test: add demo data covering four business rules",
+      "2026-12-01 09:23"
+    ],
+    [
+      "16194c5",
+      "chore: add post-deploy verification script",
+      "2026-12-01 09:23"
+    ],
+    [
+      "4c0aeef",
+      "docs: add deployment and pairing sections to README",
+      "2026-12-01 09:23"
+    ],
+    [
+      "9cdf7f8",
+      "docs: add AI code review notes",
+      "2026-12-01 09:23"
+    ],
+    [
+      "4328e44",
+      "docs: add MVP snapshot of SignUpServlet",
+      "2026-12-01 09:23"
+    ],
+    [
+      "01ab3bb",
+      "docs: add pre-hardening DBUtil snapshot",
+      "2026-12-01 09:23"
+    ],
+    [
+      "77784e4",
+      "chore: update gitignore for logs and build output",
+      "2026-12-01 09:23"
+    ],
+    [
+      "96a2986",
+      "docs: add pairing deployment checklist",
+      "2026-12-01 09:23"
+    ]
+  ]
+}

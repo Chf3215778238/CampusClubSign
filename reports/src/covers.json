@@ -1,0 +1,98 @@
+{
+  "lab1": {
+    "files": [
+      "labs/lab1-hello-servlet/pom.xml",
+      "labs/lab1-hello-servlet/src/main/java/cn/edu/kmu/jee/lab1/HelloServlet.java",
+      "labs/lab1-hello-servlet/target/lab1.war（部署产物，3.3 KB）"
+    ]
+  },
+  "lab2": {
+    "files": [
+      "labs/lab2-jdbc-crud/sql/schema.sql",
+      "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/model/Score.java",
+      "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/dao/ScoreDao.java",
+      "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/service/ScoreService.java",
+      "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/util/DbUtil.java",
+      "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/web/ScoreListServlet.java",
+      "labs/lab2-jdbc-crud/src/main/java/cn/edu/kmu/jee/lab2/web/ScoreAddServlet.java",
+      "labs/lab2-jdbc-crud/src/main/webapp/WEB-INF/views/list.jsp",
+      "labs/lab2-jdbc-crud/src/main/webapp/WEB-INF/views/add.jsp",
+      "labs/lab2-jdbc-crud/src/main/webapp/WEB-INF/classes/db.properties",
+      "labs/lab2-jdbc-crud/pom.xml"
+    ]
+  },
+  "lab3": {
+    "files": [
+      "labs/lab3-session-filter-jstl/sql/lab3.sql",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/web/LoginServlet.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/web/LogoutServlet.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/filter/AuthFilter.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/filter/EncodingFilter.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/util/JdbcHelper.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/dao/ScoreDao.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/dao/UserDao.java",
+      "labs/lab3-session-filter-jstl/src/main/java/cn/edu/kmu/jee/lab3/service/AuthService.java",
+      "labs/lab3-session-filter-jstl/src/main/webapp/WEB-INF/views/list.jsp",
+      "labs/lab3-session-filter-jstl/src/main/webapp/WEB-INF/views/login.jsp",
+      "labs/lab3-session-filter-jstl/pom.xml"
+    ]
+  },
+  "lab4": {
+    "files": [
+      "campus-club/docs/SignUpServlet_MVP_snapshot.java（MVP 阶段快照）",
+      "campus-club/src/main/java/com/club/servlet/SignUpServlet.java",
+      "campus-club/src/main/java/com/club/servlet/SignInServlet.java",
+      "campus-club/src/main/java/com/club/dao/SignUpDao.java",
+      "campus-club/src/main/java/com/club/dao/ActivityDao.java",
+      "campus-club/src/main/java/com/club/dao/UserDao.java",
+      "campus-club/src/main/java/com/club/entity/*.java（User/Club/Activity/SignUp/SignIn）",
+      "campus-club/src/main/webapp/jsp/activityList.jsp",
+      "campus-club/src/main/webapp/jsp/activityDetail.jsp",
+      "campus-club/schema.sql",
+      "campus-club/pom.xml"
+    ]
+  },
+  "lab5": {
+    "files": [
+      "campus-club/src/main/java/com/club/service/SignUpService.java",
+      "campus-club/src/main/java/com/club/servlet/SignUpServlet.java",
+      "campus-club/src/main/java/com/club/servlet/SignInServlet.java",
+      "campus-club/src/main/java/com/club/dao/SignUpDao.java",
+      "campus-club/sql/demo-data.sql",
+      "campus-club/DEPLOY.md",
+      "campus-club/schema.sql"
+    ]
+  },
+  "lab6": {
+    "files": [
+      "campus-club/DEPLOY.md",
+      "campus-club/schema.sql",
+      "campus-club/deploy/verify.bat",
+      "campus-club/pom.xml"
+    ]
+  },
+  "lab7": {
+    "files": [
+      "campus-club/docs/DBUtil_before_hardening.java（加固前快照）",
+      "campus-club/src/main/java/com/club/util/DBUtil.java",
+      "campus-club/src/main/java/com/club/servlet/HealthServlet.java",
+      "campus-club/DEPLOY.md",
+      "campus-club/docker-compose.yml",
+      "campus-club/.env.example",
+      "campus-club/deploy/verify.bat"
+    ]
+  },
+  "lab8": {
+    "files": [
+      "campus-club/README.md",
+      "campus-club/DEPLOY.md",
+      "campus-club/schema.sql",
+      "campus-club/sql/demo-data.sql",
+      "campus-club/docker-compose.yml",
+      "campus-club/deploy/verify.bat",
+      "campus-club/src/main/java/com/club/service/SignUpService.java",
+      "campus-club/src/main/java/com/club/servlet/HealthServlet.java",
+      "仓库地址：https://github.com/Chf3215778238/CampusClubSign"
+    ]
+  }
+}

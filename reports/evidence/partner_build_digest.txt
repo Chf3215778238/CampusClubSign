@@ -1,0 +1,7 @@
+D:\deepseek工作区> mvn -o -s _env\maven-settings2.xml -B -DskipTests package
+
+[INFO] Building errand-server 1.0.0
+[INFO] Replacing main artifact with repackaged archive
+[INFO] BUILD SUCCESS
+[INFO] Total time:  2.166 s
+[INFO] Finished at: 2026-12-02T16:34:57+08:00
