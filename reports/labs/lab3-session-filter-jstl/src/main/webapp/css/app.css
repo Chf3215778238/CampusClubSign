@@ -1,0 +1,146 @@
+:root {
+    --ink: #1f2933;
+    --muted: #6b7a8d;
+    --line: #d7e1ec;
+    --brand: #1a5fb4;
+    --brand-soft: #eaf2fb;
+    --ok: #1f7a45;
+    --err: #b3261e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f7fa;
+    color: var(--ink);
+    font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 24px 48px;
+}
+
+h1 {
+    font-size: 22px;
+    color: var(--brand);
+    margin: 0 0 4px;
+}
+
+.sub {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.bar {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin: 14px 0 16px;
+    flex-wrap: wrap;
+}
+
+input[type="text"], input[type="number"], input[type="password"], select {
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-size: 14px;
+    background: #fff;
+    min-width: 180px;
+}
+
+button, .btn {
+    padding: 7px 14px;
+    border: 1px solid var(--brand);
+    background: var(--brand);
+    color: #fff;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn.ghost {
+    background: #fff;
+    color: var(--brand);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(16, 42, 67, .08);
+}
+
+th, td {
+    border: 1px solid var(--line);
+    padding: 9px 12px;
+    text-align: left;
+}
+
+th {
+    background: var(--brand-soft);
+    font-weight: 600;
+}
+
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.empty { text-align: center; color: var(--muted); padding: 26px; }
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin: 12px 0;
+    border-left: 4px solid;
+}
+
+.alert.ok { background: #e9f7ef; border-color: var(--ok); color: var(--ok); }
+.alert.err { background: #fdecea; border-color: var(--err); color: var(--err); }
+
+.card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 20px 22px;
+    max-width: 520px;
+}
+
+.card label {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.card label input { display: block; width: 100%; margin-top: 5px; }
+
+.actions { display: flex; gap: 10px; align-items: center; }
+
+.meta { color: var(--muted); margin-top: 10px; font-size: 13px; }
+
+.badge {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    background: var(--brand-soft);
+    color: var(--brand);
+}
+
+.badge.warn { background: #fff4e5; color: #b26a00; }
+.badge.ok { background: #e9f7ef; color: var(--ok); }
+.badge.dark { background: #eceff3; color: #445; }
+
+/* ---- 实验三新增：顶部栏、窄卡片、小按钮、警告提示 ---- */
+.topbar { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.who { color: #6b7a8d; font-size: 13px; display: flex; align-items: center; gap: 8px; }
+.who strong { color: #1f2933; }
+.wrap.narrow { max-width: 520px; }
+.btn.sm { padding: 3px 10px; font-size: 12px; }
+.alert.warn { background: #fff4e5; border-color: #b26a00; color: #b26a00; }
